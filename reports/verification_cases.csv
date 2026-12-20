@@ -1,0 +1,201 @@
+kind,fault,severity,seed,repeat,metric,original_value,affected_value,clean_decision,naive_decision,rows,missing_spend,reasons,alloc_detected,full_detected,attributed,attribution_correct,naive_changed,sign_reversal,significance_change
+faulty,drop_from_A,0.01,3643541525,1.0,Purchase difference (pp),0.6805006519615695,0.6789914020518992,increase,increase,63786.0,0.0,214 assigned customers missing from the snapshot,False,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.01,2728489710,2.0,Purchase difference (pp),0.6805006519615695,0.6789914020518992,increase,increase,63786.0,0.0,214 assigned customers missing from the snapshot,False,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.01,1727073555,3.0,Purchase difference (pp),0.6805006519615695,0.6837323113583041,increase,increase,63786.0,0.0,214 assigned customers missing from the snapshot,False,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.01,2252318302,4.0,Purchase difference (pp),0.6805006519615695,0.6695095834390893,increase,increase,63786.0,0.0,214 assigned customers missing from the snapshot,False,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.01,2600013547,5.0,Purchase difference (pp),0.6805006519615695,0.6884732206647091,increase,increase,63786.0,0.0,214 assigned customers missing from the snapshot,False,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.03,3047714318,1.0,Purchase difference (pp),0.6805006519615695,0.6660810437142367,increase,increase,63360.0,0.0,allocation imbalance / 640 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.03,2780253841,2.0,Purchase difference (pp),0.6805006519615695,0.6757583069841838,increase,increase,63360.0,0.0,allocation imbalance / 640 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.03,290077940,3.0,Purchase difference (pp),0.6805006519615695,0.6854355702541312,increase,increase,63360.0,0.0,allocation imbalance / 640 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.03,210845246,4.0,Purchase difference (pp),0.6805006519615695,0.6660810437142367,increase,increase,63360.0,0.0,allocation imbalance / 640 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.03,3232486570,5.0,Purchase difference (pp),0.6805006519615695,0.6805969386191576,increase,increase,63360.0,0.0,allocation imbalance / 640 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.05,3859206093,1.0,Purchase difference (pp),0.6805006519615695,0.697091458791737,increase,increase,62934.0,0.0,allocation imbalance / 1066 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.05,2786144394,2.0,Purchase difference (pp),0.6805006519615695,0.6872105240553108,increase,increase,62934.0,0.0,allocation imbalance / 1066 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.05,903881718,3.0,Purchase difference (pp),0.6805006519615695,0.6773295893188848,increase,increase,62934.0,0.0,allocation imbalance / 1066 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.05,2625228808,4.0,Purchase difference (pp),0.6805006519615695,0.6921509914235239,increase,increase,62934.0,0.0,allocation imbalance / 1066 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.05,1964228858,5.0,Purchase difference (pp),0.6805006519615695,0.6921509914235239,increase,increase,62934.0,0.0,allocation imbalance / 1066 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.1,3819135092,1.0,Purchase difference (pp),0.6805006519615695,0.6320221336465944,increase,increase,61869.0,0.0,allocation imbalance / 2131 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.1,451640057,2.0,Purchase difference (pp),0.6805006519615695,0.6893855045268614,increase,increase,61869.0,0.0,allocation imbalance / 2131 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.1,3115632092,3.0,Purchase difference (pp),0.6805006519615695,0.6789558007304494,increase,increase,61869.0,0.0,allocation imbalance / 2131 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.1,1226557069,4.0,Purchase difference (pp),0.6805006519615695,0.6528815412394189,increase,increase,61869.0,0.0,allocation imbalance / 2131 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,drop_from_A,0.1,2840950194,5.0,Purchase difference (pp),0.6805006519615695,0.6893855045268614,increase,increase,61869.0,0.0,allocation imbalance / 2131 assigned customers missing from the snapshot,True,True,drop_from_A,True,False,False,False
+faulty,duplicate_buyers,0.01,1495943742,1.0,Purchase difference (pp),0.6805006519615695,0.6944021382158914,increase,increase,64006.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.01,2358002685,2.0,Purchase difference (pp),0.6805006519615695,0.7036676214372638,increase,increase,64006.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.01,2959825936,3.0,Purchase difference (pp),0.6805006519615695,0.6897357191355347,increase,increase,64006.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.01,1549462396,4.0,Purchase difference (pp),0.6805006519615695,0.6990012023569071,increase,increase,64006.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.01,2873899761,5.0,Purchase difference (pp),0.6805006519615695,0.6990012023569071,increase,increase,64006.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.03,3858502701,1.0,Purchase difference (pp),0.6805006519615695,0.6803077651855394,increase,increase,64018.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.03,1136215428,2.0,Purchase difference (pp),0.6805006519615695,0.6942348700218834,increase,increase,64018.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.03,2150222335,3.0,Purchase difference (pp),0.6805006519615695,0.7127905913487472,increase,increase,64018.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.03,2450215022,4.0,Purchase difference (pp),0.6805006519615695,0.7081954284956344,increase,increase,64018.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.03,1651430239,5.0,Purchase difference (pp),0.6805006519615695,0.7128609716438347,increase,increase,64018.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.05,2773085177,1.0,Purchase difference (pp),0.6805006519615695,0.7266777360941006,increase,increase,64029.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.05,2113002555,2.0,Purchase difference (pp),0.6805006519615695,0.6941679852901207,increase,increase,64029.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.05,3329064256,3.0,Purchase difference (pp),0.6805006519615695,0.6940676823371147,increase,increase,64029.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.05,3367499655,4.0,Purchase difference (pp),0.6805006519615695,0.7173844546276739,increase,increase,64029.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.05,2749035180,5.0,Purchase difference (pp),0.6805006519615695,0.7266412484720115,increase,increase,64029.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.1,592433619,1.0,Purchase difference (pp),0.6805006519615695,0.7634912710877856,increase,increase,64058.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.1,3500651683,2.0,Purchase difference (pp),0.6805006519615695,0.7355229555295618,increase,increase,64058.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.1,2647472709,3.0,Purchase difference (pp),0.6805006519615695,0.7263130239766785,increase,increase,64058.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.1,36654184,4.0,Purchase difference (pp),0.6805006519615695,0.7309737539036602,increase,increase,64058.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,duplicate_buyers,0.1,203244125,5.0,Purchase difference (pp),0.6805006519615695,0.7681138123610481,increase,increase,64058.0,0.0,duplicate row keys after join,False,True,duplicate_buyers,True,False,False,False
+faulty,visitor_filter,0.01,605128161,1.0,Purchase difference (pp),0.6805006519615695,0.686626059345636,increase,increase,63453.0,0.0,547 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.01,3358246113,2.0,Purchase difference (pp),0.6805006519615695,0.6858878986862996,increase,increase,63453.0,0.0,547 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.01,1293228466,3.0,Purchase difference (pp),0.6805006519615695,0.6849862701105375,increase,increase,63453.0,0.0,547 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.01,4061714735,4.0,Purchase difference (pp),0.6805006519615695,0.6849986314483146,increase,increase,63453.0,0.0,547 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.01,1811260750,5.0,Purchase difference (pp),0.6805006519615695,0.6848618444449635,increase,increase,63453.0,0.0,547 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.03,1733340924,1.0,Purchase difference (pp),0.6805006519615695,0.6947215191327073,increase,increase,62361.0,0.0,1639 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.03,1299321730,2.0,Purchase difference (pp),0.6805006519615695,0.6960177030774789,increase,increase,62361.0,0.0,1639 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.03,926196966,3.0,Purchase difference (pp),0.6805006519615695,0.6978215749152097,increase,increase,62361.0,0.0,1639 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.03,3612274990,4.0,Purchase difference (pp),0.6805006519615695,0.695568278987865,increase,increase,62361.0,0.0,1639 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.03,4167450035,5.0,Purchase difference (pp),0.6805006519615695,0.6955519847121597,increase,increase,62361.0,0.0,1639 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.05,2044299202,1.0,Purchase difference (pp),0.6805006519615695,0.7033828901583365,increase,increase,61269.0,0.0,2731 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.05,3763679102,2.0,Purchase difference (pp),0.6805006519615695,0.703985289771002,increase,increase,61269.0,0.0,2731 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.05,3075430511,3.0,Purchase difference (pp),0.6805006519615695,0.7067630745396595,increase,increase,61269.0,0.0,2731 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.05,2865961712,4.0,Purchase difference (pp),0.6805006519615695,0.7062524383145659,increase,increase,61269.0,0.0,2731 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.05,1953254400,5.0,Purchase difference (pp),0.6805006519615695,0.7072104027466483,increase,increase,61269.0,0.0,2731 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.1,3245254210,1.0,Purchase difference (pp),0.6805006519615695,0.7349813877202418,increase,increase,58539.0,0.0,5461 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.1,3403168880,2.0,Purchase difference (pp),0.6805006519615695,0.7395330250559645,increase,increase,58539.0,0.0,5461 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.1,2569909468,3.0,Purchase difference (pp),0.6805006519615695,0.7416904463135898,increase,increase,58539.0,0.0,5461 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.1,1199775509,4.0,Purchase difference (pp),0.6805006519615695,0.7308578121673545,increase,increase,58539.0,0.0,5461 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,visitor_filter,0.1,3833814822,5.0,Purchase difference (pp),0.6805006519615695,0.7359588033859981,increase,increase,58539.0,0.0,5461 assigned customers missing from the snapshot,False,True,visitor_filter,True,False,False,False
+faulty,spend_erased,0.01,2599332423,1.0,Net contribution (USD),392.84444030508274,380.4907498374628,positive,positive,64000.0,6.0,6 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.01,1483191935,2.0,Net contribution (USD),392.84444030508274,384.06337282153913,positive,positive,64000.0,6.0,6 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.01,26277479,3.0,Net contribution (USD),392.84444030508274,390.11106007802624,positive,positive,64000.0,6.0,6 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.01,1535956891,4.0,Net contribution (USD),392.84444030508274,382.8142749522056,positive,positive,64000.0,6.0,6 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.01,4162605289,5.0,Net contribution (USD),392.84444030508274,401.2367904775761,positive,positive,64000.0,6.0,6 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.03,3425716456,1.0,Net contribution (USD),392.84444030508274,364.5031696977617,positive,positive,64000.0,18.0,18 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.03,4273395251,2.0,Net contribution (USD),392.84444030508274,368.0474366721618,positive,positive,64000.0,18.0,18 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.03,3925236129,3.0,Net contribution (USD),392.84444030508274,394.0744324594456,positive,positive,64000.0,18.0,18 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.03,3031187,4.0,Net contribution (USD),392.84444030508274,373.9739714990084,positive,positive,64000.0,18.0,18 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.03,3657179694,5.0,Net contribution (USD),392.84444030508274,382.0638412455151,positive,positive,64000.0,18.0,18 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.05,1230640272,1.0,Net contribution (USD),392.84444030508274,361.04630214021176,positive,positive,64000.0,29.0,29 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.05,3010656354,2.0,Net contribution (USD),392.84444030508274,311.81500074734527,positive,positive,64000.0,29.0,29 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.05,163359046,3.0,Net contribution (USD),392.84444030508274,381.6879642615033,positive,positive,64000.0,29.0,29 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.05,1745174633,4.0,Net contribution (USD),392.84444030508274,350.3449043080321,positive,positive,64000.0,29.0,29 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.05,574727917,5.0,Net contribution (USD),392.84444030508274,386.29063299283143,positive,positive,64000.0,29.0,29 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.1,290944949,1.0,Net contribution (USD),392.84444030508274,301.57773634098663,positive,positive,64000.0,58.0,58 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.1,554479845,2.0,Net contribution (USD),392.84444030508274,324.8375698642831,positive,positive,64000.0,58.0,58 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.1,3192508208,3.0,Net contribution (USD),392.84444030508274,326.5852102089846,positive,positive,64000.0,58.0,58 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.1,2609297771,4.0,Net contribution (USD),392.84444030508274,398.848369586788,positive,positive,64000.0,58.0,58 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,spend_erased,0.1,1606915234,5.0,Net contribution (USD),392.84444030508274,353.2188142853804,positive,positive,64000.0,58.0,58 buyers with erased spend,False,True,spend_erased,True,False,False,False
+faulty,biased_removal,0.01,63549379,1.0,Purchase difference (pp),0.6805006519615695,-0.31766789627314806,increase,decrease,63358.0,0.0,642 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.01,1679053552,2.0,Purchase difference (pp),0.6805006519615695,-0.3271501644316916,increase,decrease,63358.0,0.0,642 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.01,2109818614,3.0,Purchase difference (pp),0.6805006519615695,-0.31766789627314806,increase,decrease,63358.0,0.0,642 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.01,1235143141,4.0,Purchase difference (pp),0.6805006519615695,-0.31766789627314806,increase,decrease,63358.0,0.0,642 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.01,407323549,5.0,Purchase difference (pp),0.6805006519615695,-0.3271501644316916,increase,decrease,63358.0,0.0,642 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.03,1550928494,1.0,Purchase difference (pp),0.6805006519615695,-0.5758250266137618,increase,decrease,62078.0,0.0,1922 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.03,2931002060,2.0,Purchase difference (pp),0.6805006519615695,-0.5806638923836253,increase,decrease,62078.0,0.0,1922 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.03,2659057628,3.0,Purchase difference (pp),0.6805006519615695,-0.561308429304171,increase,decrease,62078.0,0.0,1922 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.03,1474761345,4.0,Purchase difference (pp),0.6805006519615695,-0.5806638923836253,increase,decrease,62078.0,0.0,1922 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.03,1805109865,5.0,Purchase difference (pp),0.6805006519615695,-0.5806638923836253,increase,decrease,62078.0,0.0,1922 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.05,4094663449,1.0,Purchase difference (pp),0.6805006519615695,-0.5731225296442688,increase,decrease,60798.0,0.0,3202 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.05,4161980987,2.0,Purchase difference (pp),0.6805006519615695,-0.5533596837944664,increase,decrease,60798.0,0.0,3202 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.05,2231785958,3.0,Purchase difference (pp),0.6805006519615695,-0.5780632411067194,increase,decrease,60798.0,0.0,3202 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.05,1781006238,4.0,Purchase difference (pp),0.6805006519615695,-0.5632411067193676,increase,decrease,60798.0,0.0,3202 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.05,5065942,5.0,Purchase difference (pp),0.6805006519615695,-0.5830039525691699,increase,decrease,60798.0,0.0,3202 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.1,1010486823,1.0,Purchase difference (pp),0.6805006519615695,-0.5788787483702738,increase,decrease,57599.0,0.0,6401 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.1,953292389,2.0,Purchase difference (pp),0.6805006519615695,-0.5580182529335072,increase,decrease,57599.0,0.0,6401 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.1,3799365418,3.0,Purchase difference (pp),0.6805006519615695,-0.5736636245110821,increase,decrease,57599.0,0.0,6401 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.1,3728057155,4.0,Purchase difference (pp),0.6805006519615695,-0.5580182529335072,increase,decrease,57599.0,0.0,6401 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+faulty,biased_removal,0.1,3877287752,5.0,Purchase difference (pp),0.6805006519615695,-0.5371577574967406,increase,decrease,57599.0,0.0,6401 assigned customers missing from the snapshot,False,True,biased_removal,True,True,True,False
+clean,,,10042,,,,,,,,,,False,False,,,False,False,False
+clean,,,10043,,,,,,,,,,False,False,,,False,False,False
+clean,,,10044,,,,,,,,,,False,False,,,False,False,False
+clean,,,10045,,,,,,,,,,False,False,,,False,False,False
+clean,,,10046,,,,,,,,,,False,False,,,False,False,False
+clean,,,10047,,,,,,,,,,False,False,,,False,False,False
+clean,,,10048,,,,,,,,,,False,False,,,False,False,False
+clean,,,10049,,,,,,,,,,False,False,,,False,False,False
+clean,,,10050,,,,,,,,,,False,False,,,False,False,False
+clean,,,10051,,,,,,,,,,False,False,,,False,False,False
+clean,,,10052,,,,,,,,,,False,False,,,False,False,False
+clean,,,10053,,,,,,,,,,False,False,,,False,False,False
+clean,,,10054,,,,,,,,,,False,False,,,False,False,False
+clean,,,10055,,,,,,,,,,False,False,,,False,False,False
+clean,,,10056,,,,,,,,,,False,False,,,False,False,False
+clean,,,10057,,,,,,,,,,False,False,,,False,False,False
+clean,,,10058,,,,,,,,,,False,False,,,False,False,False
+clean,,,10059,,,,,,,,,,False,False,,,False,False,False
+clean,,,10060,,,,,,,,,,False,False,,,False,False,False
+clean,,,10061,,,,,,,,,,False,False,,,False,False,False
+clean,,,10062,,,,,,,,,,False,False,,,False,False,False
+clean,,,10063,,,,,,,,,,False,False,,,False,False,False
+clean,,,10064,,,,,,,,,,False,False,,,False,False,False
+clean,,,10065,,,,,,,,,,False,False,,,False,False,False
+clean,,,10066,,,,,,,,,,False,False,,,False,False,False
+clean,,,10067,,,,,,,,,,False,False,,,False,False,False
+clean,,,10068,,,,,,,,,,False,False,,,False,False,False
+clean,,,10069,,,,,,,,,,False,False,,,False,False,False
+clean,,,10070,,,,,,,,,,False,False,,,False,False,False
+clean,,,10071,,,,,,,,,,False,False,,,False,False,False
+clean,,,10072,,,,,,,,,,False,False,,,False,False,False
+clean,,,10073,,,,,,,,,,False,False,,,False,False,False
+clean,,,10074,,,,,,,,,,False,False,,,False,False,False
+clean,,,10075,,,,,,,,,,False,False,,,False,False,False
+clean,,,10076,,,,,,,,,,False,False,,,False,False,False
+clean,,,10077,,,,,,,,,,False,False,,,False,False,False
+clean,,,10078,,,,,,,,,,False,False,,,False,False,False
+clean,,,10079,,,,,,,,,,False,False,,,False,False,False
+clean,,,10080,,,,,,,,,,False,False,,,False,False,False
+clean,,,10081,,,,,,,,,,False,False,,,False,False,False
+clean,,,10082,,,,,,,,,,False,False,,,False,False,False
+clean,,,10083,,,,,,,,,,False,False,,,False,False,False
+clean,,,10084,,,,,,,,,,False,False,,,False,False,False
+clean,,,10085,,,,,,,,,,False,False,,,False,False,False
+clean,,,10086,,,,,,,,,,False,False,,,False,False,False
+clean,,,10087,,,,,,,,,,False,False,,,False,False,False
+clean,,,10088,,,,,,,,,,False,False,,,False,False,False
+clean,,,10089,,,,,,,,,,False,False,,,False,False,False
+clean,,,10090,,,,,,,,,,False,False,,,False,False,False
+clean,,,10091,,,,,,,,,,False,False,,,False,False,False
+clean,,,10092,,,,,,,,,,False,False,,,False,False,False
+clean,,,10093,,,,,,,,,,False,False,,,False,False,False
+clean,,,10094,,,,,,,,,,False,False,,,False,False,False
+clean,,,10095,,,,,,,,,,False,False,,,False,False,False
+clean,,,10096,,,,,,,,,,False,False,,,False,False,False
+clean,,,10097,,,,,,,,,,False,False,,,False,False,False
+clean,,,10098,,,,,,,,,,False,False,,,False,False,False
+clean,,,10099,,,,,,,,,,False,False,,,False,False,False
+clean,,,10100,,,,,,,,,,False,False,,,False,False,False
+clean,,,10101,,,,,,,,,,False,False,,,False,False,False
+clean,,,10102,,,,,,,,,,False,False,,,False,False,False
+clean,,,10103,,,,,,,,,,False,False,,,False,False,False
+clean,,,10104,,,,,,,,,,False,False,,,False,False,False
+clean,,,10105,,,,,,,,,,False,False,,,False,False,False
+clean,,,10106,,,,,,,,,,False,False,,,False,False,False
+clean,,,10107,,,,,,,,,,False,False,,,False,False,False
+clean,,,10108,,,,,,,,,,False,False,,,False,False,False
+clean,,,10109,,,,,,,,,,False,False,,,False,False,False
+clean,,,10110,,,,,,,,,,False,False,,,False,False,False
+clean,,,10111,,,,,,,,,,False,False,,,False,False,False
+clean,,,10112,,,,,,,,,,False,False,,,False,False,False
+clean,,,10113,,,,,,,,,,False,False,,,False,False,False
+clean,,,10114,,,,,,,,,,False,False,,,False,False,False
+clean,,,10115,,,,,,,,,,False,False,,,False,False,False
+clean,,,10116,,,,,,,,,,False,False,,,False,False,False
+clean,,,10117,,,,,,,,,,False,False,,,False,False,False
+clean,,,10118,,,,,,,,,,False,False,,,False,False,False
+clean,,,10119,,,,,,,,,,False,False,,,False,False,False
+clean,,,10120,,,,,,,,,,False,False,,,False,False,False
+clean,,,10121,,,,,,,,,,False,False,,,False,False,False
+clean,,,10122,,,,,,,,,,False,False,,,False,False,False
+clean,,,10123,,,,,,,,,,False,False,,,False,False,False
+clean,,,10124,,,,,,,,,,False,False,,,False,False,False
+clean,,,10125,,,,,,,,,,False,False,,,False,False,False
+clean,,,10126,,,,,,,,,,False,False,,,False,False,False
+clean,,,10127,,,,,,,,,,False,False,,,False,False,False
+clean,,,10128,,,,,,,,,,False,False,,,False,False,False
+clean,,,10129,,,,,,,,,,False,False,,,False,False,False
+clean,,,10130,,,,,,,,,,False,False,,,False,False,False
+clean,,,10131,,,,,,,,,,False,False,,,False,False,False
+clean,,,10132,,,,,,,,,,False,False,,,False,False,False
+clean,,,10133,,,,,,,,,,False,False,,,False,False,False
+clean,,,10134,,,,,,,,,,False,False,,,False,False,False
+clean,,,10135,,,,,,,,,,False,False,,,False,False,False
+clean,,,10136,,,,,,,,,,False,False,,,False,False,False
+clean,,,10137,,,,,,,,,,False,False,,,False,False,False
+clean,,,10138,,,,,,,,,,False,False,,,False,False,False
+clean,,,10139,,,,,,,,,,False,False,,,False,False,False
+clean,,,10140,,,,,,,,,,False,False,,,False,False,False
+clean,,,10141,,,,,,,,,,False,False,,,False,False,False

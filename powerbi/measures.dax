@@ -1,0 +1,30 @@
+// Create each measure separately. Use one campaign, budget and policy per result.
+Assigned = SUM ( arm_totals[assigned] )
+Buyers = SUM ( arm_totals[buyers] )
+Visitors = SUM ( arm_totals[visitors] )
+Total Spend = SUM ( arm_totals[total_spend] )
+Purchase Rate = DIVIDE ( [Buyers], [Assigned] )
+Visit Rate = DIVIDE ( [Visitors], [Assigned] )
+Spend per Assigned = DIVIDE ( [Total Spend], [Assigned] )
+
+Diff (pp) = SELECTEDVALUE ( campaign_contrasts[diff_pp] )
+CI Low (pp) = SELECTEDVALUE ( campaign_contrasts[ci_low_pp] )
+CI High (pp) = SELECTEDVALUE ( campaign_contrasts[ci_high_pp] )
+Holm p = SELECTEDVALUE ( campaign_contrasts[holm_p] )
+Extra Purchases per 10k = SELECTEDVALUE ( campaign_contrasts[extra_purchases_per_10k] )
+Decision Label = IF ( HASONEVALUE ( campaign_contrasts[campaign] ), SELECTEDVALUE ( campaign_contrasts[decision] ) )
+
+Single Estimate = COUNTROWS ( policy_by_budget ) = 1
+Purchase Gain per 10k = IF ( [Single Estimate], SELECTEDVALUE ( policy_by_budget[purchase_gain_per_10k] ) )
+Spend Gain per 10k = IF ( [Single Estimate], SELECTEDVALUE ( policy_by_budget[spend_gain_per_10k] ) )
+Contacts = IF ( [Single Estimate], INT ( ROUND ( [Audience Value] * SELECTEDVALUE ( policy_by_budget[budget] ), 8 ) ) )
+Incremental Spend = IF ( [Single Estimate], IF ( [Contacts] = 0, 0, [Audience Value] * DIVIDE ( [Spend Gain per 10k], 10000 ) ) )
+Contact Cost = [Contacts] * [Cost per Email Value]
+Net Contribution = IF ( [Single Estimate], [Margin Value] * [Incremental Spend] - [Contact Cost] )
+Break Even = DIVIDE ( [Margin Value] * [Incremental Spend], [Contacts] )
+Net Low = IF ( [Single Estimate], IF ( [Contacts] = 0, 0, [Margin Value] * [Audience Value] * SELECTEDVALUE ( policy_by_budget[spend_low] ) / 10000 - [Contact Cost] ) )
+Net High = IF ( [Single Estimate], IF ( [Contacts] = 0, 0, [Margin Value] * [Audience Value] * SELECTEDVALUE ( policy_by_budget[spend_high] ) / 10000 - [Contact Cost] ) )
+
+Faults Detected = IF ( HASONEVALUE ( verification_scenarios[checker] ), SUM ( verification_scenarios[faults_detected] ) )
+Detection Rate = DIVIDE ( [Faults Detected], SUM ( verification_scenarios[n_faulty] ) )
+False Alarms = IF ( HASONEVALUE ( verification_scenarios[checker] ), SUM ( verification_scenarios[false_alarms] ) )

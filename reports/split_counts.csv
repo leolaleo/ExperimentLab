@@ -1,0 +1,10 @@
+split,arm,assigned,buyers
+evaluation,A,6349,79
+evaluation,B,6507,65
+evaluation,control,6284,37
+train,A,10709,124
+train,B,10504,92
+train,control,10743,66
+validation,A,4249,64
+validation,B,4376,32
+validation,control,4279,19

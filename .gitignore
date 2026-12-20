@@ -1,0 +1,30 @@
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+# Raw data, fitted models and row-level predictions: rebuild with one command.
+data/raw/*
+data/synthetic/*
+!data/raw/README.md
+reports/artifacts/
+# Executed notebook copy (kept clean in source control).
+notebooks/*_executed.ipynb
+reports/synthetic/artifacts/
+*.joblib
+*.parquet
+.streamlit/secrets.toml
+dist/
+build/
+
+# Local Power BI Desktop state and untracked runtime exports
+**/.pbi/
+**/*.pbix
+ExperimentLab_Run.zip
+ExperimentLab_Output.zip

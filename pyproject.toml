@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "experimentlab"
+version = "1.0.0"
+description = "A/B testing and causal uplift on the Hillstrom email experiment, with experiment verification."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Abhirami Kathirvel" }]
+dependencies = [
+    "duckdb>=1.0",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.4",
+    "xgboost-cpu>=3.0,<4; sys_platform == 'linux' and platform_machine == 'x86_64'",
+    "xgboost>=3.0,<4; sys_platform != 'linux' or platform_machine != 'x86_64'",
+    "joblib>=1.4",
+    "plotly>=6,<7",
+    "streamlit>=1.68,<1.69",
+    "pyyaml>=6.0",
+    "matplotlib>=3.8",
+    "pyarrow>=15",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "nbformat>=5.9", "nbconvert>=7.0", "ipykernel>=6"]
+
+[project.scripts]
+experimentlab = "experimentlab.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

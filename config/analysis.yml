@@ -1,0 +1,52 @@
+# ExperimentLab analysis plan.
+# Frozen before outcomes are computed. The config hash is recorded in run metadata.
+# This is a retrospective analysis of a public randomized experiment.
+
+seed: 42
+
+population:
+  description: All originally assigned customers.
+  block_on_unresolved_missing: true
+
+campaigns:
+  # A is the first named campaign and the primary targeting question.
+  A: "Mens E-Mail"
+  B: "Womens E-Mail"
+  control: "No E-Mail"
+
+outcomes:
+  primary: conversion        # purchase within two weeks (binary)
+  secondary: [visit, spend]  # visit rate; average spend per assigned customer, zeros included
+
+features: [recency, history, mens, womens, newbie, zip_code, channel]
+categorical: [zip_code, channel]
+numeric: [recency, history, mens, womens, newbie]
+
+assignment_probability: 0.3333333333333333   # equal thirds in the original design
+
+inference:
+  family_alpha: 0.05         # Holm family level across the two primary comparisons
+  ci_level: 0.95             # Newcombe intervals (individual, unadjusted)
+  srm_alpha: 0.001           # sample ratio mismatch flag (chi-square GOF)
+  smd_flag: 0.10             # standardized mean difference flag for balance
+  bootstrap_replicates: 2000
+
+split:
+  train: 0.50
+  validation: 0.20
+  evaluation: 0.30
+
+targeting:
+  capacity: 0.30             # contact share, 30%
+  primary_campaign: A
+
+planning:
+  audience: 10000
+  cost_per_email: 0.10
+  margin: 0.30
+
+verification:
+  fault_severities: [0.01, 0.03, 0.05, 0.10]
+  n_faulty: 100
+  n_clean: 100
+  low_evidence_min_buyers: 10

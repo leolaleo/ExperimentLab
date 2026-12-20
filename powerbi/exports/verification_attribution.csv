@@ -1,0 +1,6 @@
+fault,detected,correctly_attributed,n,run_id
+drop_from_A,20,20,20,c8e880fa7d878a59
+duplicate_buyers,20,20,20,c8e880fa7d878a59
+visitor_filter,20,20,20,c8e880fa7d878a59
+spend_erased,20,20,20,c8e880fa7d878a59
+biased_removal,20,20,20,c8e880fa7d878a59
